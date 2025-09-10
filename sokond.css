@@ -52,7 +52,7 @@ margin-top: 50px;
     border-radius:20px 20px 20px 20px;
 }
 a:hover, a:visited, a:link, a:active {
-    color: white;
+    color: rgb(255, 255, 255);
     text-decoration: none;
 } 
 
