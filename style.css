@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    
+}
+body{
+
+    background-image:url("img/backgrund.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header{
+    
+    margin-left: 20px;
+    border-radius: 20px 20px 20px 20px;
+    padding: 30px;
+    text-align: center;
+    background-color: rgb(52, 57, 57);
+    width: 30%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+   
+   
+    
+}
+
+a:hover, a:visited, a:link, a:active {
+    color: white;
+    text-decoration: none;
+} 
+    
+
+.topimg{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    
+}
+.topimg>img{
+    margin: auto;
+    height: 400px;
+    border: 10px solid rgb(207, 66, 66);
+    margin-top: 50px;
+    border-radius: 20px 20px 20px 20px;
+}
+
+    
+    
+
+.intresen{
+        display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 20px 20px 20px 20px;
+}
+.intresen>div{
+    border: 3px solid rgb(207, 66, 66);
+    background-color: rgb(207, 102, 102);
+    border-radius: 20px 20px 20px 20px;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    border-radius: 20px 20px 20px 20px;
+    
+}
+
+.golf{
+    border: 3px solid rgb(207, 66, 66);
+    background-color: rgb(207, 102, 102);
+    padding: 3px;
+    border-radius: 20px 0px 0px 20px;
+}
+.gaiming{
+    border: 3px solid rgb(207, 66, 66);
+    background-color: rgb(207, 102, 102);
+    padding: 3px;
+    border-radius: 0px 20px 20px 0px;
+}

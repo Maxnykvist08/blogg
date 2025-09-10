@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    
+}
+body{
+
+    background-image:url("img/backgrund.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header{
+    
+    margin-left: 20px;
+    border-radius: 20px 20px 20px 20px;
+    padding: 30px;
+    text-align: center;
+    background-color: rgb(52, 57, 57);
+    width: 30%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+   
+    
+}
+.förstadelen{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+.FÖRSTABILD{
+    display: grid;
+    grid-template-columns: 1fr  1fr ;
+}
+
+.img-golf{
+height: 550px;
+width: auto;
+border-radius:20px 20px 20px 20px;
+border: 10px solid  rgb(207, 66, 66);
+padding: 9px;
+background-color: rgb(207, 102, 102);
+margin-top: 50px;
+    
+}
+.text1{
+    margin-top: 400px;
+    height: fit-content;
+    border: 5px solid  rgb(207, 66, 66);
+    padding: 9px;
+    background-color: rgb(207, 102, 102);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius:20px 20px 20px 20px;
+}
+a:hover, a:visited, a:link, a:active {
+    color: white;
+    text-decoration: none;
+} 
+
+.andradel{
+    display: grid;
+    grid-template-columns: 3fr 1fr 2fr;
+margin-top: -500px;
+margin-bottom: 50px;
+
+}
+
+.text2{
+    
+    
+    height: fit-content;
+    border: 5px solid  rgb(207, 66, 66);
+    padding: 9px;
+    background-color: rgb(207, 102, 102);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius:20px 20px 20px 20px;
+    margin-right: 50px;
+}
+
+.BLOGGBILD{
+height: 350px;
+width: auto;
+border-radius:20px 20px 20px 20px;
+border: 10px solid  rgb(207, 66, 66);
+padding: 9px;
+background-color: rgb(207, 102, 102);
+}
